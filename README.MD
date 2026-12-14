@@ -7,4 +7,4 @@
 - 💻 I have built a project called [TechNova](https://github.com/fahadsaqib61-web/TechNova).
 - 🎯 My goal is to become a Full-Stack Web Developer.
 
-Thanks for visiting my profile!
+Thanks for visiting my profile
